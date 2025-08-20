@@ -1,24 +1,250 @@
-<!-- 
-HTML Template for Missions, delete and replace with mission HTML
--->
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="es">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="stylesheet" href="style.css" />
-  <title>Gnius Club</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Playbook - Preescolar Sesión 17</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
 </head>
-
 <body>
-  <h1>
-    Playbook HTML Placeholder Template
-  </h1>
-  <p>
-    Replace with actual playbook code.
-  </p>
-  <script src="script.js"></script>
+<header>
+<h1><span class="book-icon">📋</span> <strong>Playbook Sesión 17 Kínder 1</strong></h1>
+<div class="header-widgets">
+<div class="timer-container">
+<span id="timer">⏱️ 00:00</span>
+<button id="startStop">Start</button>
+<button id="reset">Reset</button>
+</div>
+<div class="theme-toggle">
+<i class="fas fa-sun"></i>
+<label class="switch">
+<input type="checkbox" id="theme-toggle-input">
+<span class="slider round"></span>
+</label>
+<i class="fas fa-moon"></i>
+</div>
+</div>
+</header>
+<div class="main-container">
+<aside class="activity-list">
+<h2>Actividades</h2>
+<ul>
+<li><a href="#activity-0">📝</a></li>
+<li><a href="#activity-1">1</a></li>
+<li><a href="#activity-2">2</a></li>
+<li><a href="#activity-3">3</a></li>
+<li><a href="#activity-4">4</a></li>
+</ul>
+<div class="sidebar-info">
+<p>💡 Cada actividad está diseñada para ser lúdica y captar la atención de los más pequeños.</p>
+<p>⏱️ Los tiempos son una guía. Sé flexible y adáptate al ritmo del grupo.</p>
+</div>
+</aside>
+<main class="content">
+<div class="progress-bar">
+<div class="progress"></div>
+</div>
+<button id="toggle-dialogues">Mostrar todos los diálogos</button>
+<div class="activity-card" id="activity-0">
+<h2><span class="book-icon">📝</span> De un Vistazo: Misión: ¡Manos a la Obra con Nuestro Robot Ayudante!</h2>
+<p class="overview-subtitle">Resumen rápido de objetivos, materiales y preparación para esta aventura de aprendizaje.</p>
+<div class="overview-table-container">
+<table>
+<thead>
+<tr>
+<th style="width: 50%;">Objetivos, Tácticas y Entregable</th>
+<th style="width: 50%;">Materiales Específicos y Preparación Previa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<strong>Objetivos de Aprendizaje:</strong>
+<ul>
+<li>Construir un modelo tridimensional de su "Robot Ayudante" a partir de su plan.</li>
+<li>Colaborar en la construcción.</li>
+<li>Desarrollar la creatividad y resolución de problemas.</li>
+</ul>
+<strong>Secuencia Didáctica de la Misión:</strong>
+<ul>
+<li>⚡ Actividad 1: Bienvenida y Calentamiento Cerebral</li>
+<li>⚡ Actividad 2: Planteamiento del Reto y Cuento</li>
+<li>⚡ Actividad 3: ¡Manos a la Obra! (Actividad Principal)</li>
+<li>⚡ Actividad 4: Puesta en Común y Cierre de la Misión</li>
+</ul>
+<strong>Entregable Clave:</strong>
+<ul>
+<li>Un robot construido en equipo que se parezca al diseño original, ¡demostrando que todos fueron ingenieros colaborativos!</li>
+</ul>
+</td>
+<td>
+<strong>Materiales Específicos:</strong>
+<ul>
+<li>Planes de la sesión anterior.</li>
+<li>Bloques IBRICK</li>
+<li>Bloques LEGO Duplo</li>
+<li>Material de reciclaje simple (cajas, tubos de cartón, opcional).</li>
+</ul>
+<strong>Preparación Previa para ESTA Sesión:</strong>
+<ol>
+<li><strong>Revisión de Materiales:</strong> Asegurar que todos los materiales estén completos, limpios y listos para ser repartidos.</li>
+<li><strong>Preparación del Espacio:</strong> Organizar el aula para facilitar la actividad (círculo en el suelo, mesas de trabajo, espacio para moverse).</li>
+<li><strong>Familiarización:</strong> Leer el playbook completo para entender el flujo narrativo, los diálogos y las transiciones. Tener clara la historia o el reto que se presentará.</li>
+</ol>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="activity-card" id="activity-1">
+<h2>⚡ Actividad 1: ¡Activando Motores: Recordando Nuestro Gran Diseño! ⏰ 5 min</h2>
+<p>Es hora de despertar nuestras mentes de ingenieros y recordar el increíble robot que diseñamos.</p>
+<div class="steps">
+<div class="step-card">
+<div class="step-content">
+<h3>Paso 1: Reunión de Ingenieros y Recordatorio del Plan ⏰ 2 min</h3>
+<p>Asegurar que cada equipo tenga a la mano el plan de su robot de la sesión anterior. Circular por los equipos, preguntando sobre los detalles del diseño. (Proyectar Diapositiva 1)</p>
+</div>
+<div class="collapsible">
+<button type="button" class="collapsible-button">Diálogo Sugerido</button>
+<div class="collapsible-content">
+<p class="dialogue assistant">¡Equipo de ingenieros y diseñadores, bienvenidos de nuevo a nuestra súper fábrica de robots! ¡Qué emoción me da verlos con tanta energía! ¿Recuerdan la misión de la semana pasada? ¡Diseñamos a nuestro propio robot ayudante! Ahora es el momento de revisar esos planos maestros. ¡A ver esos dibujos increíbles! ¿Qué va a hacer nuestro robot? ¿Para qué lo creamos? ¡Cuéntenme todo, mis futuros inventores!</p>
+</div>
+</div>
+</div>
+<div class="step-card">
+<div class="step-content">
+<h3>Paso 2: ¡Imaginando Nuestro Robot en Acción! ⏰ 3 min</h3>
+<p>Después de revisar los planes, invitar a cada equipo a describir brevemente qué hará su robot y cómo lo imaginan funcionando. Fomentar la expresión oral y la escucha activa entre compañeros. (Proyectar Diapositiva 2)</p>
+</div>
+<div class="collapsible">
+<button type="button" class="collapsible-button">Diálogo Sugerido</button>
+<div class="collapsible-content">
+<p class="dialogue assistant">¡Maravilloso! ¡Ya recordamos nuestros planos! Ahora, quiero que cierren un momentito los ojos y piensen: ¿Cómo se verá nuestro robot cuando esté terminado? ¿Qué movimiento hará? ¿Ayudará a ordenar los juguetes, a cantar canciones, a dar abrazos? ¡Cuéntenme, mis geniales diseñadores, cómo imaginan a su robot ayudante en acción! ¡Vamos a compartir nuestras fantásticas ideas!</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="activity-card" id="activity-2">
+<h2>⚡ Actividad 2: ¡A Preparar la Estación de Construcción! ⏰ 5 min</h2>
+<p>Antes de construir, necesitamos las herramientas y piezas correctas para que nuestro robot cobre vida.</p>
+<div class="steps">
+<div class="step-card">
+<div class="step-content">
+<h3>Paso 1: Selección y Organización de Materiales ⏰ 3 min</h3>
+<p>Distribuir los bloques IBRICK, LEGO Duplo y el material de reciclaje (si aplica) a cada equipo. Animar el diálogo sobre las piezas. (Proyectar Diapositiva 3)</p>
+</div>
+<div class="collapsible">
+<button type="button" class="collapsible-button">Diálogo Sugerido</button>
+<div class="collapsible-content">
+<p class="dialogue assistant">¡Excelente, ya tenemos claro qué hará nuestro robot! ¡Ahora, como buenos ingenieros, necesitamos nuestras herramientas y materiales! ¡Es como si fuéramos a buscar los tesoros escondidos para nuestra construcción! Aquí tenemos muchísimos bloques y piezas de colores, ¡una verdadera mina de oro para construir! ¿Qué piezas creen que necesitamos para las ruedas de nuestro robot? ¿Y para esos brazos fuertes que dibujaron? ¡A buscar las piezas perfectas, mis pequeños constructores! ¡Manos a la obra, que la fábrica no se detiene!</p>
+</div>
+</div>
+</div>
+<div class="step-card">
+<div class="step-content">
+<h3>Paso 2: Materiales Listos, ¡Manos Limpias! ⏰ 2 min</h3>
+<p>Una vez distribuidos los materiales, recordar la importancia de cuidar las piezas y mantener el área de trabajo organizada. Hacer una pequeña pausa para que se laven las manos si es necesario, o usen gel antibacterial. (Proyectar Diapositiva 4)</p>
+</div>
+<div class="collapsible">
+<button type="button" class="collapsible-button">Diálogo Sugerido</button>
+<div class="collapsible-content">
+<p class="dialogue assistant">¡Excelente trabajo buscando esas piezas! Ahora, somos ingenieros muy cuidadosos, ¿verdad? Vamos a asegurarnos de que nuestras manos estén limpias y que nuestras piezas estén listas para ser usadas. ¡Vamos a ponerlas con cuidado en nuestra mesa o en el suelo para que no se pierdan! ¡Cada pieza es importante para nuestro robot! ¿Están listos nuestros materiales para cobrar vida?</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="activity-card" id="activity-3">
+<h2>⚡ Actividad 3: ¡Construyendo Nuestro Robot Ayudante! ⏰ 25 min</h2>
+<p>¡Es el momento más emocionante! Usaremos nuestros materiales para transformar nuestros dibujos en increíbles robots tridimensionales.</p>
+<div class="steps">
+<div class="step-card">
+<div class="step-content">
+<h3>Paso 1: Organización y Primeros Bloques ⏰ 5 min</h3>
+<p>Asegurar que los equipos estén listos para empezar, que tengan sus planos y materiales. Dar una señal de inicio. (Proyectar Diapositiva 5)</p>
+</div>
+<div class="collapsible">
+<button type="button" class="collapsible-button">Diálogo Sugerido</button>
+<div class="collapsible-content">
+<p class="dialogue assistant">¡Muy bien, equipos! ¡Ya tenemos nuestros planos y todos los materiales listos para la acción! ¿Están listos para ver cómo sus ideas cobran vida? ¡Recuerden que es un trabajo de equipo! ¡Todos son importantes en esta construcción! ¡A la cuenta de tres, empezamos a construir nuestro robot ayudante! ¡Una, dos, y... TRES! ¡Que empiece la construcción! (Poner música instrumental animada de fondo para simular una "fábrica de robots". El docente actúa como "supervisor de la fábrica", ofreciendo ayuda y ánimo.)</p>
+</div>
+</div>
+</div>
+<div class="step-card">
+<div class="step-content">
+<h3>Paso 2: Creación y Colaboración en la Fábrica ⏰ 10 min</h3>
+<p>Circular entre los equipos, observando, ofreciendo ayuda, haciendo preguntas abiertas para fomentar la creatividad y la resolución de problemas. Animar la colaboración. (Proyectar Diapositiva 6)</p>
+</div>
+<div class="collapsible">
+<button type="button" class="collapsible-button">Diálogo Sugerido</button>
+<div class="collapsible-content">
+<p class="dialogue assistant">¡Wow, qué ingenio veo por aquí! ¡Ese robot está quedando padrísimo! ¿Y qué parte están construyendo ahora? ¿Cómo van a hacer para que esa pieza se quede pegada? ¡Recuerden que si tienen una idea, compártanla con su equipo! ¡Quizás alguien tiene la pieza perfecta para lo que necesitan! ¡Sigan así, mis pequeños genios! ¡El Supervisor de la Fábrica está muy orgulloso de su trabajo en equipo!</p>
+</div>
+</div>
+</div>
+<div class="step-card">
+<div class="step-content">
+<h3>Paso 3: Superando Retos y Ajustes ⏰ 10 min</h3>
+<p>Observar a los equipos, interviniendo solo cuando sea necesario para guiar la resolución de pequeños problemas (ej. una pieza no encaja, no encuentran una forma). Fomentar la prueba y error y la búsqueda de alternativas. (Proyectar Diapositiva 7)</p>
+</div>
+<div class="collapsible">
+<button type="button" class="collapsible-button">Diálogo Sugerido</button>
+<div class="collapsible-content">
+<p class="dialogue assistant">¡Mis pequeños ingenieros, la construcción es emocionante! A veces, las piezas no encajan justo como queremos, ¿verdad? ¡Eso es normal en una fábrica! ¿Qué podemos hacer si una pieza no se queda? ¿Podemos probar otra? ¿O quizás pedirle una idea a un compañero? ¡No se rindan, son unos excelentes solucionadores de problemas! ¡Sigan intentándolo, que cada intento nos acerca más a nuestro robot perfecto!</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="activity-card" id="activity-4">
+<h2>⚡ Actividad 4: ¡Pausa en la Fábrica: Robots a Descansar! ⏰ 5 min</h2>
+<p>Hemos construido robots increíbles. Es tiempo de darles un breve descanso antes de nuestra próxima aventura.</p>
+<div class="steps">
+<div class="step-card">
+<div class="step-content">
+<h3>Paso 1: Organización y Recolección de Robots ⏰ 3 min</h3>
+<p>Indicar el tiempo restante. Ayudar a los equipos a guardar sus robots en un lugar seguro y visible en el salón. Recoger materiales sobrantes. (Proyectar Diapositiva 8)</p>
+</div>
+<div class="collapsible">
+<button type="button" class="collapsible-button">Diálogo Sugerido</button>
+<div class="collapsible-content">
+<p class="dialogue assistant">¡Atención, equipos de constructores! ¡Nos quedan solo unos minutitos para terminar esta fase de la misión! ¡Qué robots tan espectaculares han creado! Ahora, con mucho cuidado, vamos a llevar a nuestros robots a un lugar seguro en el salón, ¡como si fuera su estación de descanso personal! ¡Así estarán listos para la próxima vez que los visitemos! ¡A acomodar todo con mucho orden y cuidado!</p>
+</div>
+</div>
+</div>
+<div class="step-card">
+<div class="step-content">
+<h3>Paso 2: ¡Nuestros Robots Estrellas! ⏰ 1 min</h3>
+<p>Antes de la despedida final, invitar a cada equipo a levantar su robot y mostrarlo a los demás, celebrando el trabajo en equipo y la creatividad. (Proyectar Diapositiva 9)</p>
+</div>
+<div class="collapsible">
+<button type="button" class="collapsible-button">Diálogo Sugerido</button>
+<div class="collapsible-content">
+<p class="dialogue assistant">¡Miren qué maravillas han creado! ¡Levanten sus robots con orgullo! ¡Uno por uno, vamos a ver los increíbles robots que cada equipo construyó hoy! ¡Aplausos para todos estos ingenieros! ¡Cada robot es un campeón! ¡Qué trabajo tan asombroso!</p>
+</div>
+</div>
+</div>
+<div class="step-card">
+<div class="step-content">
+<h3>Paso 3: Reflexión Final y Despedida ⏰ 1 min</h3>
+<p>Reunir a los niños para una breve reflexión y felicitación. (Proyectar Diapositiva 10)</p>
+</div>
+<div class="collapsible">
+<button type="button" class="collapsible-button">Diálogo Sugerido</button>
+<div class="collapsible-content">
+<p class="dialogue assistant">¡Equipo, pongan atención! ¡Qué día tan productivo tuvimos en nuestra fábrica de robots! ¡Estoy impresionado con la creatividad y el trabajo en equipo que demostraron hoy! ¡Cada robot es único y especial! ¡De verdad hicieron un trabajo excelente! ¡Misión cumplida por hoy! La próxima vez, ¡prepárense porque le enseñaremos a nuestro robot qué hacer! ¡Nos vemos en la próxima aventura, mis súper ingenieros!</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+<script src="script.js"></script>
 </body>
-
 </html>
